@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description"
+		content="أيمن عادل ناصر - مهندس تقنية معلومات ومطور برمجيات متكامل متخصص في Flutter و PHP و JavaScript">
+	<meta name="keywords" content="مطور برمجيات, Flutter, PHP, JavaScript, مهندس تقنية معلومات, Full-Stack Developer">
+	<meta name="author" content="أيمن عادل ناصر">
+	<meta name="theme-color" content="#2563eb">
+	<title>أيمن عادل ناصر | مطور برمجيات متكامل</title>
+
+	<!-- Manifest -->
+	<link rel="manifest" href="manifest.json">
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;900&display=swap"
+		rel="stylesheet">
+
+	<!-- Font Awesome -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="styles-new.css">
+</head>
+
+<body class="lang-ar">
+	<!-- Navigation -->
+	<nav class="navbar" id="navbar">
+		<div class="container nav-container">
+			<div class="logo">
+				<span class="logo-text">أيمن<span class="highlight">.</span>عادل</span>
+			</div>
+			<ul class="nav-menu" id="nav-menu">
+				<li><a href="#home" class="nav-link active" data-translate="navHome">الرئيسية</a></li>
+				<li><a href="#services" class="nav-link" data-translate="navServices">الخدمات</a></li>
+				<li><a href="#portfolio" class="nav-link" data-translate="navPortfolio">المشاريع</a></li>
+				<li><a href="#skills" class="nav-link" data-translate="navSkills">المهارات</a></li>
+				<li><a href="#contact" class="nav-link" data-translate="navContact">تواصل معي</a></li>
+			</ul>
+			<button class="lang-toggle" id="lang-toggle" aria-label="Toggle Language">
+				<i class="fas fa-globe"></i>
+				<span class="lang-text">EN</span>
+			</button>
+			<div class="hamburger" id="hamburger">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</div>
+	</nav>
+
+	<!-- Hero Section -->
+	<section class="hero" id="home">
+		<div class="hero-background">
+			<div class="gradient-orb orb-1"></div>
+			<div class="gradient-orb orb-2"></div>
+			<div class="gradient-orb orb-3"></div>
+		</div>
+		<div class="container hero-container">
+			<div class="hero-content">
+				<div class="hero-text">
+					<h1 class="hero-title">
+						<span class="greeting" data-translate="heroGreeting">مرحباً، أنا</span>
+						<span class="name" data-translate="heroName">أيمن عادل ناصر</span>
+					</h1>
+					<h2 class="hero-subtitle">
+						<span class="typing-text">مطور برمجيات متكامل</span>
+					</h2>
+					<p class="hero-description" data-translate="heroDescription">
+						أقوم بتحويل الأفكار إلى تطبيقات واقعية (Web & Mobile)
+						<br>
+						متخصص في بناء حلول برمجية مبتكرة باستخدام Flutter و PHP و JavaScript
+					</p>
+					<div class="hero-buttons">
+						<a href="#contact" class="btn btn-primary" data-translate="btnContact">
+							<span>تواصل معي</span>
+							<i class="fas fa-paper-plane"></i>
+						</a>
+						<a href="#portfolio" class="btn btn-secondary" data-translate="btnPortfolio">
+							<span>شاهد أعمالي</span>
+							<i class="fas fa-briefcase"></i>
+						</a>
+					</div>
+					<div class="social-links">
+						<a href="#" class="social-link" aria-label="GitHub">
+							<i class="fab fa-github"></i>
+						</a>
+						<a href="#" class="social-link" aria-label="LinkedIn">
+							<i class="fab fa-linkedin-in"></i>
+						</a>
+						<a href="#" class="social-link" aria-label="Twitter">
+							<i class="fab fa-twitter"></i>
+						</a>
+						<a href="mailto:garashaymenadele@gmail.com" class="social-link" aria-label="Email">
+							<i class="fas fa-envelope"></i>
+						</a>
+					</div>
+				</div>
+				<div class="hero-image">
+					<div class="image-wrapper">
+						<div class="floating-card card-1">
+							<i class="fab fa-flutter"></i>
+							<span>Flutter</span>
+						</div>
+						<div class="floating-card card-2">
+							<i class="fab fa-php"></i>
+							<span>PHP</span>
+						</div>
+						<div class="floating-card card-3">
+							<i class="fab fa-js"></i>
+							<span>JavaScript</span>
+						</div>
+						<div class="floating-card card-4">
+							<i class="fas fa-database"></i>
+							<span>MySQL</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="scroll-indicator">
+				<div class="mouse">
+					<div class="wheel"></div>
+				</div>
+				<p data-translate="scrollDown">اسحب للأسفل</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Services Section -->
+	<section class="services" id="services">
+		<div class="container">
+			<div class="section-header">
+				<h2 class="section-title">
+					<span class="title-number">01.</span>
+					<span data-translate="servicesTitle">ماذا أفعل؟</span>
+				</h2>
+				<p class="section-subtitle" data-translate="servicesSubtitle">الخدمات التي أقدمها</p>
+			</div>
+			<div class="services-grid">
+				<div class="service-card">
+					<div class="service-icon">
+						<i class="fas fa-mobile-alt"></i>
+					</div>
+					<h3 class="service-title" data-translate="service1Title">تطوير تطبيقات الموبايل</h3>
+					<p class="service-description" data-translate="service1Desc">
+						بناء تطبيقات أندرويد و iOS احترافية باستخدام Flutter & Dart
+						مع واجهات مستخدم جذابة وأداء عالي
+					</p>
+					<ul class="service-features">
+						<li><i class="fas fa-check"></i> <span data-translate="service1Feature1">تطبيقات
+								Cross-platform</span></li>
+						<li><i class="fas fa-check"></i> <span data-translate="service1Feature2">واجهات مستخدم
+								متجاوبة</span></li>
+						<li><i class="fas fa-check"></i> <span data-translate="service1Feature3">تكامل مع APIs</span>
+						</li>
+					</ul>
+				</div>
+
+				<div class="service-card">
+					<div class="service-icon">
+						<i class="fas fa-code"></i>
+					</div>
+					<h3 class="service-title" data-translate="service2Title">تطوير مواقع الويب</h3>
+					<p class="service-description" data-translate="service2Desc">
+						إنشاء مواقع ديناميكية وتطبيقات ويب متكاملة باستخدام
+						PHP, JavaScript, HTML5 & CSS3
+					</p>
+					<ul class="service-features">
+						<li><i class="fas fa-check"></i> <span data-translate="service2Feature1">مواقع ديناميكية</span>
+						</li>
+						<li><i class="fas fa-check"></i> <span data-translate="service2Feature2">قواعد بيانات
+								MySQL</span></li>
+						<li><i class="fas fa-check"></i> <span data-translate="service2Feature3">تصميم متجاوب</span>
+						</li>
+					</ul>
+				</div>
+
+				<div class="service-card">
+					<div class="service-icon">
+						<i class="fas fa-network-wired"></i>
+					</div>
+					<h3 class="service-title" data-translate="service3Title">إدارة الشبكات وحلول IT</h3>
+					<p class="service-description" data-translate="service3Desc">
+						صيانة وتأسيس الشبكات، إدارة البروتوكولات، وتقديم حلول
+						تقنية معلومات متكاملة
+					</p>
+					<ul class="service-features">
+						<li><i class="fas fa-check"></i> <span data-translate="service3Feature1">تأسيس الشبكات</span>
+						</li>
+						<li><i class="fas fa-check"></i> <span data-translate="service3Feature2">الصيانة والدعم</span>
+						</li>
+						<li><i class="fas fa-check"></i> <span data-translate="service3Feature3">حلول IT متكاملة</span>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Skills Section -->
+	<section class="skills" id="skills">
+		<div class="container">
+			<div class="section-header">
+				<h2 class="section-title">
+					<span class="title-number">02.</span>
+					<span data-translate="skillsTitle">المهارات التقنية</span>
+				</h2>
+				<p class="section-subtitle" data-translate="skillsSubtitle">التقنيات التي أتقنها</p>
+			</div>
+			<div class="skills-container">
+				<div class="skills-category">
+					<h3 class="category-title">
+						<i class="fas fa-mobile-screen"></i>
+						<span data-translate="skillCat1">تطوير الموبايل</span>
+					</h3>
+					<div class="skills-list">
+						<div class="skill-item">
+							<div class="skill-header">
+								<span class="skill-name">
+									<i class="fab fa-flutter"></i>
+									Flutter & Dart
+								</span>
+								<span class="skill-level" data-translate="skillLevelAdvanced">متقدم</span>
+							</div>
+							<div class="skill-bar">
+								<div class="skill-progress" style="width: 90%"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="skills-category">
+					<h3 class="category-title">
+						<i class="fas fa-globe"></i>
+						<span data-translate="skillCat2">تطوير الويب</span>
+					</h3>
+					<div class="skills-list">
+						<div class="skill-item">
+							<div class="skill-header">
+								<span class="skill-name">
+									<i class="fab fa-html5"></i>
+									HTML5 & CSS3
+								</span>
+								<span class="skill-level" data-translate="skillLevelAdvanced">متقدم</span>
+							</div>
+							<div class="skill-bar">
+								<div class="skill-progress" style="width: 95%"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<div class="skill-header">
+								<span class="skill-name">
+									<i class="fab fa-js"></i>
+									JavaScript
+								</span>
+								<span class="skill-level" data-translate="skillLevelAdvanced">متقدم</span>
+							</div>
+							<div class="skill-bar">
+								<div class="skill-progress" style="width: 85%"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<div class="skill-header">
+								<span class="skill-name">
+									<i class="fab fa-php"></i>
+									PHP
+								</span>
+								<span class="skill-level" data-translate="skillLevelAdvanced">متقدم</span>
+							</div>
+							<div class="skill-bar">
+								<div class="skill-progress" style="width: 88%"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="skills-category">
+					<h3 class="category-title">
+						<i class="fas fa-database"></i>
+						<span data-translate="skillCat3">قواعد البيانات</span>
+					</h3>
+					<div class="skills-list">
+						<div class="skill-item">
+							<div class="skill-header">
+								<span class="skill-name">
+									<i class="fas fa-database"></i>
+									MySQL
+								</span>
+								<span class="skill-level" data-translate="skillLevelAdvanced">متقدم</span>
+							</div>
+							<div class="skill-bar">
+								<div class="skill-progress" style="width: 90%"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="skills-category">
+					<h3 class="category-title">
+						<i class="fas fa-code"></i>
+						<span data-translate="skillCat4">لغات البرمجة</span>
+					</h3>
+					<div class="skills-list">
+						<div class="skill-item">
+							<div class="skill-header">
+								<span class="skill-name">
+									<i class="fas fa-c"></i>
+									C++ & C#
+								</span>
+								<span class="skill-level" data-translate="skillLevelIntermediate">متوسط</span>
+							</div>
+							<div class="skill-bar">
+								<div class="skill-progress" style="width: 75%"></div>
+							</div>
+						</div>
+						<div class="skill-item">
+							<div class="skill-header">
+								<span class="skill-name">
+									<i class="fab fa-java"></i>
+									Java
+								</span>
+								<span class="skill-level" data-translate="skillLevelIntermediate">متوسط</span>
+							</div>
+							<div class="skill-bar">
+								<div class="skill-progress" style="width: 70%"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="skills-category">
+					<h3 class="category-title">
+						<i class="fas fa-network-wired"></i>
+						<span data-translate="skillCat5">الشبكات والأنظمة</span>
+					</h3>
+					<div class="skills-list">
+						<div class="skill-item">
+							<div class="skill-header">
+								<span class="skill-name">
+									<i class="fas fa-server"></i>
+									<span data-translate="skillNetworking">صيانة وتأسيس الشبكات</span>
+								</span>
+								<span class="skill-level" data-translate="skillLevelAdvanced">متقدم</span>
+							</div>
+							<div class="skill-bar">
+								<div class="skill-progress" style="width: 85%"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Portfolio Section -->
+	<section class="portfolio" id="portfolio">
+		<div class="container">
+			<div class="section-header">
+				<h2 class="section-title">
+					<span class="title-number">03.</span>
+					<span data-translate="portfolioTitle">المشاريع</span>
+				</h2>
+				<p class="section-subtitle" data-translate="portfolioSubtitle">بعض من أعمالي السابقة</p>
+			</div>
+			<div class="portfolio-grid">
+				<div class="portfolio-card">
+					<div class="portfolio-image">
+						<img src="assets/project1.jpg" alt="مشروع تطبيق موبايل">
+						<div class="portfolio-overlay">
+							<a href="#" class="portfolio-link">
+								<i class="fas fa-external-link-alt"></i>
+							</a>
+							<a href="#" class="portfolio-link">
+								<i class="fab fa-github"></i>
+							</a>
+						</div>
+					</div>
+					<div class="portfolio-content">
+						<h3 class="portfolio-title" data-translate="project1Title">تطبيق موبايل متكامل</h3>
+						<p class="portfolio-description" data-translate="project1Desc">
+							تطبيق Flutter متكامل مع واجهة مستخدم عصرية وتكامل مع APIs
+						</p>
+						<div class="portfolio-tags">
+							<span class="tag">Flutter</span>
+							<span class="tag">Dart</span>
+							<span class="tag">Firebase</span>
+						</div>
+					</div>
+				</div>
+
+				<div class="portfolio-card">
+					<div class="portfolio-image">
+						<img src="assets/project2.jpg" alt="موقع ويب ديناميكي">
+						<div class="portfolio-overlay">
+							<a href="#" class="portfolio-link">
+								<i class="fas fa-external-link-alt"></i>
+							</a>
+							<a href="#" class="portfolio-link">
+								<i class="fab fa-github"></i>
+							</a>
+						</div>
+					</div>
+					<div class="portfolio-content">
+						<h3 class="portfolio-title" data-translate="project2Title">موقع ويب ديناميكي</h3>
+						<p class="portfolio-description" data-translate="project2Desc">
+							موقع ويب متكامل مع لوحة تحكم إدارية وقاعدة بيانات
+						</p>
+						<div class="portfolio-tags">
+							<span class="tag">PHP</span>
+							<span class="tag">MySQL</span>
+							<span class="tag">JavaScript</span>
+						</div>
+					</div>
+				</div>
+
+				<div class="portfolio-card">
+					<div class="portfolio-image">
+						<img src="assets/project3.jpg" alt="نظام إدارة">
+						<div class="portfolio-overlay">
+							<a href="#" class="portfolio-link">
+								<i class="fas fa-external-link-alt"></i>
+							</a>
+							<a href="#" class="portfolio-link">
+								<i class="fab fa-github"></i>
+							</a>
+						</div>
+					</div>
+					<div class="portfolio-content">
+						<h3 class="portfolio-title" data-translate="project3Title">نظام إدارة متكامل</h3>
+						<p class="portfolio-description" data-translate="project3Desc">
+							نظام إدارة شامل مع واجهات متعددة ونظام صلاحيات
+						</p>
+						<div class="portfolio-tags">
+							<span class="tag">PHP</span>
+							<span class="tag">MySQL</span>
+							<span class="tag">Bootstrap</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Contact Section -->
+	<section class="contact" id="contact">
+		<div class="container">
+			<div class="section-header">
+				<h2 class="section-title">
+					<span class="title-number">04.</span>
+					<span data-translate="contactTitle">تواصل معي</span>
+				</h2>
+				<p class="section-subtitle" data-translate="contactSubtitle">هل لديك مشروع؟ دعنا نتحدث</p>
+			</div>
+			<div class="contact-container">
+				<div class="contact-info">
+					<h3 class="contact-info-title" data-translate="contactInfoTitle">معلومات التواصل</h3>
+					<p class="contact-info-text" data-translate="contactInfoText">
+						أنا متاح دائماً للمشاريع الجديدة والفرص المثيرة.
+						لا تتردد في التواصل معي!
+					</p>
+					<div class="contact-details">
+						<div class="contact-detail">
+							<div class="detail-icon">
+								<i class="fas fa-envelope"></i>
+							</div>
+							<div class="detail-text">
+								<h4 data-translate="contactEmail">البريد الإلكتروني</h4>
+								<p>garashaymenadele@gmail.com</p>
+							</div>
+						</div>
+						<div class="contact-detail">
+							<div class="detail-icon">
+								<i class="fas fa-phone"></i>
+							</div>
+							<div class="detail-text">
+								<h4 data-translate="contactPhone">الهاتف</h4>
+								<p dir="ltr">+967 738 523 444</p>
+							</div>
+						</div>
+						<div class="contact-detail">
+							<div class="detail-icon">
+								<i class="fas fa-map-marker-alt"></i>
+							</div>
+							<div class="detail-text">
+								<h4 data-translate="contactLocation">الموقع</h4>
+								<p data-translate="contactLocationValue">اليمن</p>
+							</div>
+						</div>
+					</div>
+					<div class="contact-social">
+						<a href="#" class="contact-social-link">
+							<i class="fab fa-github"></i>
+						</a>
+						<a href="#" class="contact-social-link">
+							<i class="fab fa-linkedin-in"></i>
+						</a>
+						<a href="#" class="contact-social-link">
+							<i class="fab fa-twitter"></i>
+						</a>
+						<a href="https://wa.me/967738523444" class="contact-social-link">
+							<i class="fab fa-whatsapp"></i>
+						</a>
+					</div>
+				</div>
+				<form class="contact-form" id="contact-form">
+					<div class="form-group">
+						<label for="name" data-translate="formName">الاسم</label>
+						<input type="text" id="name" name="name" required>
+					</div>
+					<div class="form-group">
+						<label for="email" data-translate="formEmail">البريد الإلكتروني</label>
+						<input type="email" id="email" name="email" required>
+					</div>
+					<div class="form-group">
+						<label for="subject" data-translate="formSubject">الموضوع</label>
+						<input type="text" id="subject" name="subject" required>
+					</div>
+					<div class="form-group">
+						<label for="message" data-translate="formMessage">الرسالة</label>
+						<textarea id="message" name="message" rows="5" required></textarea>
+					</div>
+					<button type="submit" class="btn btn-primary btn-submit" data-translate="formSubmit">
+						<span>إرسال الرسالة</span>
+						<i class="fas fa-paper-plane"></i>
+					</button>
+				</form>
+			</div>
+		</div>
+	</section>
+
+	<!-- Footer -->
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-content">
+				<p class="footer-text" data-translate="footerText">
+					صُمم وطُور بواسطة <span class="highlight">أيمن عادل ناصر</span>
+				</p>
+				<p class="footer-copyright" data-translate="footerCopyright">
+					&copy; 2026 جميع الحقوق محفوظة
+				</p>
+			</div>
+		</div>
+	</footer>
+
+	<!-- Custom JavaScript -->
+	<script src="translations.js"></script>
+	<script src="script.js"></script>
+</body>
+
+</html>
